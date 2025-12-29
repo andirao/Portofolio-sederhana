@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Tagesschrift&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://unpkg.com/feather-icons"></script>
+    <style>
+      html {
+        scroll-behavior: smooth;
+      }
+      .nama {
+        font-family: "Tagesschrift", system-ui;
+        font-weight: 400;
+        font-style: normal;
+      }
+    </style>
+  </head>
+  <body class="bg-slate-950 text-slate-200">
+    <nav class="relative">
+      <div
+        class="fixed top-0 left-0 w-full bg-slate-900/80 backdrop-blur border-b border-cyan-400/30 shadow-[0_0_25px_rgba(34,211,238,0.35)] z-50 flex items-center"
+      >
+        <a class="nama text-xl my-5 ml-10 text-slate-200" href="#">
+          <span class="text-cyan-400">Okta</span>RA
+        </a>
+
+        <!-- HAMBURGER -->
+        <button
+          id="menuBtn"
+          class="cursor-pointer ml-auto my-5 mx-10 text-slate-100"
+          href="#"
+        >
+          <i data-feather="menu"></i>
+        </button>
+      </div>
+
+      <!-- DROPDOWN MENU -->
+      <div
+        id="menu"
+        class="fixed right-5 top-[72px] w-48 bg-slate-900 text-slate-200 border border-cyan-400/30 rounded-xl shadow-[0_0_30px_rgba(34,211,238,0.35)] flex flex-col py-3 z-50 opacity-0 scale-95 -translate-y-2 pointer-events-none transition-all duration-300 ease-out"
+      >
+        <a
+          href="#Home"
+          class="px-5 py-2 hover:bg-cyan-400/20 hover:text-cyan-300"
+          >Home</a
+        >
+        <a
+          href="#About"
+          class="px-5 py-2 hover:bg-cyan-400/20 hover:text-cyan-300"
+          >About</a
+        >
+        <a
+          href="#Experience"
+          class="px-5 py-2 hover:bg-cyan-400/20 hover:text-cyan-300"
+          >Experience</a
+        >
+        <a
+          href="#Project"
+          class="px-5 py-2 hover:bg-cyan-400/20 hover:text-cyan-300"
+          >Project</a
+        >
+        <a href="#Sotact" class="px-5 py-2 hover:bg-slate-400"
+          >SocMed & Contact</a
+        >
+      </div>
+    </nav>
+
+    <!--Header-->
+    <div id="Home" class="py-10 bg-slate-900">
+      <div class="w-100 items-center justify-center mx-auto my-auto mt-20">
+        <img
+          src="profil.jpg"
+          class="w-40 h-40 mx-auto object-cover rounded-[2vw] border border-cyan-400/40 shadow-[0_0_40px_rgba(34,211,238,0.4)]"
+        />
+        <h2 class="font-serif text-lg font-bold pt-3 text-center">
+          Mahasiswa | Teknik Komputer
+        </h2>
+      </div>
+    </div>
+    <svg
+      class="bg-slate-900"
+      xmlns="http://www.w3.org/2000/svg"
+      viewBox="0 0 1440 320"
+    >
+      <path
+        fill="#020617"
+        stroke="#22d3ee"
+        stroke-width="10"
+        paint-order="stroke fill"
+        d="M0,96L17.1,85.3C34.3,75,69,53,103,42.7C137.1,32,171,32,206,69.3C240,107,274,181,309,213.3C342.9,245,377,235,411,234.7C445.7,235,480,245,514,256C548.6,267,583,277,617,266.7C651.4,256,686,224,720,197.3C754.3,171,789,149,823,144C857.1,139,891,149,926,133.3C960,117,994,75,1029,80C1062.9,85,1097,139,1131,138.7C1165.7,139,1200,85,1234,80C1268.6,75,1303,117,1337,122.7C1371.4,128,1406,96,1423,80L1440,64L1440,320L1422.9,320C1405.7,320,1371,320,1337,320C1302.9,320,1269,320,1234,320C1200,320,1166,320,1131,320C1097.1,320,1063,320,1029,320C994.3,320,960,320,926,320C891.4,320,857,320,823,320C788.6,320,754,320,720,320C685.7,320,651,320,617,320C582.9,320,549,320,514,320C480,320,446,320,411,320C377.1,320,343,320,309,320C274.3,320,240,320,206,320C171.4,320,137,320,103,320C68.6,320,34,320,17,320L0,320Z"
+      ></path>
+    </svg>
+
+    <!--Section-->
+    <div
+      class="container mx-auto my-auto mt-30 bg-slate-900 border border-cyan-400/20 text-slate-300 shadow-[0_0_25px_rgba(34,211,238,0.25)] hover:border-cyan-400 rounded-[2vw] p-3 shadow-lg hover:shadow-[0_0_45px_rgba(34,211,238,0.6)] transition duration-300 hover:shadow-2xl"
+    >
+      <h1 id="About" class="font-serif text-xl font-bold text-center my-5">
+        Tentang Saya
+      </h1>
+      <p class="p-3 font-serif text-center">
+        Hi! Perkenalkan nama saya Lorem ipsum, dolor sit amet consectetur
+        adipisicing elit. Illo, odio debitis, voluptatem reiciendis ipsam quis
+        sapiente blanditiis fuga dignissimos incidunt praesentium. Libero
+        tempora in distinctio autem quis voluptatibus laudantium, pariatur earum
+        nihil deleniti ad accusamus quos sit numquam debitis alias
+        necessitatibus explicabo reiciendis aut provident enim corporis corrupti
+        asperiores porro?
+      </p>
+    </div>
+    <div
+      class="container mx-auto my-auto mt-30 bg-slate-900 border border-cyan-400/20 text-slate-300 shadow-[0_0_25px_rgba(34,211,238,0.25)] hover:border-cyan-400 rounded-[2vw] p-3 shadow-lg hover:shadow-[0_0_45px_rgba(34,211,238,0.6)] transition duration-300 hover:shadow-2xl"
+    >
+      <h1 id="Experience" class="font-serif text-xl font-bold text-center my-5">
+        Pengalaman Saya
+      </h1>
+      <p class="p-3 font-serif text-center">
+        Hi! Perkenalkan nama saya Lorem ipsum dolor sit amet consectetur,
+        adipisicing elit. Veniam praesentium architecto aliquid eum aspernatur
+        non reprehenderit, ut in quidem aut, recusandae illum veritatis minus
+        odio impedit accusantium nesciunt. Ex asperiores veniam corrupti
+        commodi, excepturi blanditiis ad ipsam, iste voluptates deserunt vel
+        voluptatum architecto. Id suscipit illum numquam labore necessitatibus
+        vitae nesciunt perferendis eum nobis, voluptatem ad nam cumque quo.
+        Reiciendis fugit, at minima aut vel veritatis itaque exercitationem
+        molestias optio ab aperiam enim. Magni laboriosam explicabo ea molestias
+        quasi omnis quaerat numquam aspernatur quidem labore dolorem deserunt
+        corporis magnam culpa quod aliquid veritatis qui, optio, nesciunt quia,
+        vero eos? Maxime?
+      </p>
+    </div>
+    <div
+      class="container mx-auto my-auto mt-30 bg-slate-900 border border-cyan-400/20 text-slate-300 shadow-[0_0_25px_rgba(34,211,238,0.25)] hover:border-cyan-400 rounded-[2vw] p-3 shadow-lg hover:shadow-[0_0_45px_rgba(34,211,238,0.6)] transition duration-300 hover:shadow-2xl"
+    >
+      <h1 id="Project" class="font-serif text-xl font-bold text-center my-5">
+        Project Saya
+      </h1>
+      <div
+        id="project"
+        class="grid grid-cols-[repeat(auto-fit,minmax(180px,1fr))] gap-4 my-5 pt-5 justify-items-center"
+      >
+        <img
+          class="w-full h-40 object-cover rounded-lg border border-cyan-400/20 hover:scale-105 hover:shadow-[0_0_25px_rgba(34,211,238,0.5)] transition"
+          src="gambar1.jpg"
+        />
+        <img
+          class="w-full h-40 object-cover rounded-lg border border-cyan-400/20 hover:scale-105 hover:shadow-[0_0_25px_rgba(34,211,238,0.5)] transition"
+          src="gambar1.jpg"
+        />
+        <img
+          class="w-full h-40 object-cover rounded-lg border border-cyan-400/20 hover:scale-105 hover:shadow-[0_0_25px_rgba(34,211,238,0.5)] transition"
+          src="gambar1.jpg"
+        />
+        <img
+          class="w-full h-40 object-cover rounded-lg border border-cyan-400/20 hover:scale-105 hover:shadow-[0_0_25px_rgba(34,211,238,0.5)] transition"
+          src="gambar1.jpg"
+        />
+        <img
+          class="w-full h-40 object-cover rounded-lg border border-cyan-400/20 hover:scale-105 hover:shadow-[0_0_25px_rgba(34,211,238,0.5)] transition"
+          src="gambar1.jpg"
+        />
+      </div>
+    </div>
+    <div class="container mx-auto my-auto mt-15">
+      <h1 id="Sotact" class="font-serif text-xl font-bold text-center my-5">
+        Media Sosial
+      </h1>
+      <ul class="flex gap-20 justify-center">
+        <li
+          class="hover:text-slate-400 bg-slate-900 border border-cyan-400/30 text-cyan-400 rounded-xl p-4 shadow-[0_0_20px_rgba(34,211,238,0.4)] hover:text-white hover:shadow-[0_0_40px_rgba(34,211,238,0.8)] transition"
+        >
+          <i data-feather="instagram"></i>
+        </li>
+        <li
+          class="hover:text-slate-400 bg-slate-900 border border-cyan-400/30 text-cyan-400 rounded-xl p-4 shadow-[0_0_20px_rgba(34,211,238,0.4)] hover:text-white hover:shadow-[0_0_40px_rgba(34,211,238,0.8)] transition"
+        >
+          <i data-feather="facebook"></i>
+        </li>
+        <li
+          class="hover:text-slate-400 bg-slate-900 border border-cyan-400/30 text-cyan-400 rounded-xl p-4 shadow-[0_0_20px_rgba(34,211,238,0.4)] hover:text-white hover:shadow-[0_0_40px_rgba(34,211,238,0.8)] transition"
+        >
+          <i data-feather="twitter"></i>
+        </li>
+        <li
+          class="hover:text-slate-400 bg-slate-900 border border-cyan-400/30 text-cyan-400 rounded-xl p-4 shadow-[0_0_20px_rgba(34,211,238,0.4)] hover:text-white hover:shadow-[0_0_40px_rgba(34,211,238,0.8)] transition"
+        >
+          <i data-feather="linkedin"></i>
+        </li>
+      </ul>
+    </div>
+    <div class="container mx-auto my-auto mt-15">
+      <h1 class="font-serif text-xl font-bold text-center my-5">
+        Email & Kontak
+      </h1>
+      <ul class="flex gap-20 justify-center">
+        <li
+          class="hover:text-slate-400 bg-slate-900 border border-cyan-400/30 text-cyan-400 rounded-xl p-4 shadow-[0_0_20px_rgba(34,211,238,0.4)] hover:text-white hover:shadow-[0_0_40px_rgba(34,211,238,0.8)] transition"
+        >
+          <i data-feather="mail"></i>
+        </li>
+        <li
+          class="hover:text-slate-400 bg-slate-900 border border-cyan-400/30 text-cyan-400 rounded-xl p-4 shadow-[0_0_20px_rgba(34,211,238,0.4)] hover:text-white hover:shadow-[0_0_40px_rgba(34,211,238,0.8)] transition"
+        >
+          <i data-feather="phone"></i>
+        </li>
+      </ul>
+    </div>
+    <svg
+      class="bg-slate-900 mt-20"
+      xmlns="http://www.w3.org/2000/svg"
+      viewBox="0 0 1440 320"
+    >
+      <path
+        fill="#020617"
+        stroke="#22d3ee"
+        stroke-width="10"
+        paint-order="stroke fill"
+        d="M0,96L17.1,85.3C34.3,75,69,53,103,42.7C137.1,32,171,32,206,69.3C240,107,274,181,309,213.3C342.9,245,377,235,411,234.7C445.7,235,480,245,514,256C548.6,267,583,277,617,266.7C651.4,256,686,224,720,197.3C754.3,171,789,149,823,144C857.1,139,891,149,926,133.3C960,117,994,75,1029,80C1062.9,85,1097,139,1131,138.7C1165.7,139,1200,85,1234,80C1268.6,75,1303,117,1337,122.7C1371.4,128,1406,96,1423,80L1440,64L1440,0L1422.9,0C1405.7,0,1371,0,1337,0C1302.9,0,1269,0,1234,0C1200,0,1166,0,1131,0C1097.1,0,1063,0,1029,0C994.3,0,960,0,926,0C891.4,0,857,0,823,0C788.6,0,754,0,720,0C685.7,0,651,0,617,0C582.9,0,549,0,514,0C480,0,446,0,411,0C377.1,0,343,0,309,0C274.3,0,240,0,206,0C171.4,0,137,0,103,0C68.6,0,34,0,17,0L0,0Z"
+      ></path>
+    </svg>
+
+    <!--Footer-->
+    <footer class="h-18 w-full bg-slate-900">
+      <p class="text-center font-serif py-5">© Okta RA</p>
+    </footer>
+    <script>
+      feather.replace();
+
+      const menuBtn = document.getElementById("menuBtn");
+      const menu = document.getElementById("menu");
+
+      let isOpen = false;
+
+      menuBtn.addEventListener("click", (e) => {
+        e.stopPropagation();
+        isOpen = !isOpen;
+
+        if (isOpen) {
+          menu.classList.remove(
+            "opacity-0",
+            "scale-95",
+            "-translate-y-2",
+            "pointer-events-none"
+          );
+          menu.classList.add("opacity-100", "scale-100", "translate-y-0");
+        } else {
+          menu.classList.add(
+            "opacity-0",
+            "scale-95",
+            "-translate-y-2",
+            "pointer-events-none"
+          );
+          menu.classList.remove("opacity-100", "scale-100", "translate-y-0");
+        }
+      });
+
+      // klik di luar menu → tutup
+      document.addEventListener("click", () => {
+        menu.classList.add(
+          "opacity-0",
+          "scale-95",
+          "-translate-y-2",
+          "pointer-events-none"
+        );
+        menu.classList.remove("opacity-100", "scale-100", "translate-y-0");
+        isOpen = false;
+      });
+    </script>
+  </body>
+</html>
